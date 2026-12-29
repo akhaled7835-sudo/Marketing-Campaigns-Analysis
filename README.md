@@ -2,7 +2,7 @@
 
 An interactive **Power BI** dashboard built to analyze marketing campaign performance, measure **Return on Investment (ROI)**, and help stakeholders optimize budget allocation across channels, industries, and regions.
 
-![Marketing Campaigns Dashboard](dashboard.png)
+![Marketing Campaigns Dashboard](Marketing%20Camoagins%20Analysis.png)
 
 ## 🎯 Business Problem
 Companies invest heavily across multiple marketing channels (Search Engine Ads, Social Media, Influencer Marketing, TV, etc.) without clearly seeing which channel delivers the highest **ROI**, or which region and industry generate the strongest revenue relative to spend.
@@ -21,10 +21,13 @@ Companies invest heavily across multiple marketing channels (Search Engine Ads, 
 * **Africa** generated the highest revenue and spend overall, recording **22K conversions (18.45%)**, while **North America** recorded **24K conversions**.
 
 ## 🖼️ Interactive Tooltip Preview
-![Interactive Tooltip](tooltip.png)
+![Interactive Tooltip](Marketing%20Camoagins%20Analysis%202.png)
 
 ## 📂 Project Files
-* `dashboard.png`: Main dashboard view.
-* `tooltip.png`: Interactive hover tooltip view.
-* `.pbix`: Full interactive Power BI report file.
-* `.xlsx` / `.csv`: Cleaned dataset file.
+* `marketing workshop.pbix`: Full interactive Power BI report file.
+* `workshop marketing.xlsx`: Excel workbook containing the data.
+* `marketing campaign details.csv`: Campaign details dataset.
+* `marketing campaign performance.csv`: Campaign performance metrics dataset.
+* `region performance.csv`: Regional performance dataset.
+* `Marketing Camoagins Analysis.png`: Main dashboard screenshot.
+* `Marketing Camoagins Analysis 2.png`: Interactive hover tooltip screenshot.
